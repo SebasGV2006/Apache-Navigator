@@ -2,3 +2,5 @@ node_modules/
 .expo/
 .next/
 .env*
+!mobile/.env.example
+!api/.env.example

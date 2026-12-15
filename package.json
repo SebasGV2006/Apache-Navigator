@@ -1,0 +1,11 @@
+{
+  "name": "apache-navigator",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:api": "node scripts/dev.mjs --api-only",
+    "dev:mobile": "node scripts/dev.mjs --mobile-only",
+    "net:check": "node scripts/net-check.mjs"
+  }
+}
